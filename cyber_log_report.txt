@@ -1,0 +1,50 @@
+===== CYBER THREAT LOG REPORT =====
+Name: Michael Kenji Ochong
+Handle: MCM-32
+Start Time: 2026-08-27 13:34:35.723120
+End Time: 2026-08-27 13:35:50.227637
+Duration (minutes): 1.24
+Score: 10/10
+Rating: EXPERT
+---- Threat Logs ----
+Threat: MySQL Data Theft
+CRITICAL: Ransomware activity suspected via
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: HTTP Web Exploit
+WARNING: Multiple authentication failures for service
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: HTTPS Web Exploit
+NOTICE: Suspicious traffic pattern detected targeting port 
+NOTICE: Suspicious traffic pattern detected targeting port 
+-------------------
+Threat: Telnet Credential Theft
+CRITICAL: Ransomware activity suspected via
+ALERT: Failed login attempt detected from 192.168.1.90 on port
+-------------------
+Threat: SSH Brute Force Attack
+ALERT: Failed login attempt detected from 192.168.1.6 on port
+ALERT: Failed login attempt detected from 192.168.1.68 on port
+-------------------
+Threat: RDP Brute Force Attack
+WARNING: Multiple authentication failures for service
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: SMB Ransomware Attack
+ALERT: Failed login attempt detected from 192.168.1.168 on port
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: POP3 Credential Sniffing
+NOTICE: Suspicious traffic pattern detected targeting port 
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Possible brute force attempt detected
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: DNS Amplification DDoS
+ALERT: Possible brute force attempt detected
+ALERT: Possible brute force attempt detected
+-------------------
+===================================
